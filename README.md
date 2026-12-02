@@ -154,8 +154,6 @@ where scalograms_path = src+'scalograms'
 <b> Focal Seizure-Onset Detection Model: </b> <br> Once you have the features processed, the model can be run by executing the following command in the terminal: <br>
 <b> <i> python3 model.py src </i> </b> <br>
 
-<b>Disclaimer: </b> This software is published only to support reproducibility in research.
-
 <b>Affiliations: </b> The source code is being published in affiliation with the University of Bonn, Germany (https://www.uni-bonn.de/de). 
 
 <b>Acknowledgements: </b> This work was partially funded by the Ministry of Culture and Science of the State of North Rhine-Westphalia, Germany (“iBehave”), the German Federal Ministry of Research, Technology and Space (BMFTR) (“SecureNeuroAI”, 16KIS2345K) and the Lamarr Institute for Machine Learning and Artificial Intelligence (https://lamarr-institute.org/).
